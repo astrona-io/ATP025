@@ -19,12 +19,12 @@ names `git checkout` only so learners recognise it.
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | Getting Started | 10 % | [ATS130](https://github.com/astrona-io/ATS130) | Draft, labs not yet run with `astrona test` |
-| STG002 | Your First Repository | 25 % | [ATS131](https://github.com/astrona-io/ATS131) | Draft, labs not yet run with `astrona test` |
-| STG003 | Reading History | 15 % | [ATS132](https://github.com/astrona-io/ATS132) | Draft, labs not yet run with `astrona test` |
-| STG004 | Undoing Mistakes | 15 % | [ATS133](https://github.com/astrona-io/ATS133) | Draft, labs not yet run with `astrona test` |
-| STG005 | Branches And Merging | 20 % | [ATS134](https://github.com/astrona-io/ATS134) | Draft, labs not yet run with `astrona test` |
-| STG006 | Working With Others | 15 % | [ATS135](https://github.com/astrona-io/ATS135) | Draft, labs not yet run with `astrona test` |
+| STG001 | Getting Started | 10 % | [ATS130](https://github.com/astrona-io/ATS130) | Alpha, labs not yet run with `astrona test` |
+| STG002 | Your First Repository | 25 % | [ATS131](https://github.com/astrona-io/ATS131) | Alpha, labs not yet run with `astrona test` |
+| STG003 | Reading History | 15 % | [ATS132](https://github.com/astrona-io/ATS132) | Alpha, labs not yet run with `astrona test` |
+| STG004 | Undoing Mistakes | 15 % | [ATS133](https://github.com/astrona-io/ATS133) | Alpha, labs not yet run with `astrona test` |
+| STG005 | Branches And Merging | 20 % | [ATS134](https://github.com/astrona-io/ATS134) | Alpha, labs not yet run with `astrona test` |
+| STG006 | Working With Others | 15 % | [ATS135](https://github.com/astrona-io/ATS135) | Alpha, labs not yet run with `astrona test` |
 
 Lab runtime: every playground and lab is a QEMU virtual machine with Ubuntu
 24.04 and Git 2.43; the learner works as the normal user `student`. Labs that
