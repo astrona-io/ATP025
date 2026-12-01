@@ -1,0 +1,142 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP025
+  slug: git-fundamentals
+  title: "Git Fundamentals"
+  description: >-
+    The Git Fundamentals track: one course per domain — what version control
+    is and how to set Git up, your first repository with the staging area and
+    commits, reading history, undoing mistakes safely, branches and merging,
+    and working with others through remotes and pull requests — with
+    readings, ungraded playgrounds and graded hands-on labs in an Ubuntu
+    virtual machine that runs on your own computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Git"
+    - "Version Control"
+    - "Developer Tools"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Beginners who have never used version control and can open a terminal, change directory and edit a text file."
+  difficulty: "Beginner"
+
+  # Git Fundamentals is an Astrona course, not a certification exam. The
+  # domains and their weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Open a terminal, move between folders with cd and ls, and edit a text file."
+    - "A computer that can run the Astrona CLI with QEMU, for the playgrounds and labs."
+
+  learningOutcomes:
+    - "Explain what version control is, install Git, set your identity and default branch, and find answers in Git's built-in help."
+    - "Create and clone repositories, stage and commit changes with clear messages, compare changes with diff, and ignore, remove and move files."
+    - "Read the history with log, show and shortlog, name commits by hash, HEAD and references, and find who changed a line with blame and grep."
+    - "Undo changes safely with restore, amend, revert and reset, and recover lost commits from the reflog."
+    - "Create and switch branches, merge with and without a merge commit, resolve conflicts, stash work and tag releases."
+    - "Connect to a remote over HTTPS or SSH, fetch, pull and push, fix a rejected push, and work with feature branches, pull requests, rebase and cherry-pick."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP025-STG001"
+      title: "Getting Started"
+      description: "What version control is, Git compared with hosting services, installing Git, setting your name, email and default branch, and finding answers in Git's built-in help."
+      weight: 10
+      learningOutcomes:
+        - "What Is Version Control?"
+        - "Install Git And Set It Up"
+        - "Get Help From Git"
+      maturity: draft
+      content:
+        - ref: ATS130
+          repository: "https://github.com/astrona-io/ATS130"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP025-STG002"
+      title: "Your First Repository"
+      description: "Creating and cloning repositories, the working tree, staging area and repository, status, add and commit, diff and diff --staged, and .gitignore, rm, rm --cached and mv."
+      weight: 25
+      learningOutcomes:
+        - "Start A Repository: init And clone"
+        - "Stage And Commit Changes"
+        - "See What Changed: git diff"
+        - "Ignore, Remove And Move Files"
+      maturity: draft
+      content:
+        - ref: ATS131
+          repository: "https://github.com/astrona-io/ATS131"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP025-STG003"
+      title: "Reading History"
+      description: "Reading the log with its filters, shortlog, commit hashes, HEAD, HEAD~1 and HEAD^, branch and tag names, git show, and finding who changed a line with blame and grep."
+      weight: 15
+      learningOutcomes:
+        - "Read The Log"
+        - "Name A Commit"
+        - "Find Who Changed A Line"
+      maturity: draft
+      content:
+        - ref: ATS132
+          repository: "https://github.com/astrona-io/ATS132"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP025-STG004"
+      title: "Undoing Mistakes"
+      description: "Restoring files and unstaging, amending the last commit, revert compared with reset --soft, --mixed and --hard, and recovering lost commits with the reflog."
+      weight: 15
+      learningOutcomes:
+        - "Restore Files And Amend A Commit"
+        - "Revert Or Reset A Commit"
+        - "Recover Lost Commits With The Reflog"
+      maturity: draft
+      content:
+        - ref: ATS133
+          repository: "https://github.com/astrona-io/ATS133"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP025-STG005"
+      title: "Branches And Merging"
+      description: "Creating, switching and deleting branches, fast-forward and merge-commit merges, resolving conflicts, stashing work, and lightweight and annotated tags."
+      weight: 20
+      learningOutcomes:
+        - "Create And Switch Branches"
+        - "Merge Branches"
+        - "Resolve Merge Conflicts"
+        - "Stash Work And Tag Releases"
+      maturity: draft
+      content:
+        - ref: ATS134
+          repository: "https://github.com/astrona-io/ATS134"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP025-STG006"
+      title: "Working With Others"
+      description: "Remotes and origin, HTTPS with a credential helper compared with SSH keys, fetch, pull and push, upstream tracking, rejected pushes, feature branches and pull requests, and a first look at rebase and cherry-pick."
+      weight: 15
+      learningOutcomes:
+        - "Connect To A Remote"
+        - "Fetch, Pull And Push"
+        - "Feature Branches And Pull Requests"
+      maturity: draft
+      content:
+        - ref: ATS135
+          repository: "https://github.com/astrona-io/ATS135"
+          path: "."
+          version: "0.1.0"
