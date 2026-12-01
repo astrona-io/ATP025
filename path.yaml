@@ -13,7 +13,7 @@ metadata:
     virtual machine that runs on your own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -57,7 +57,7 @@ spec:
         - "What Is Version Control?"
         - "Install Git And Set It Up"
         - "Get Help From Git"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS130
           repository: "https://github.com/astrona-io/ATS130"
@@ -73,7 +73,7 @@ spec:
         - "Stage And Commit Changes"
         - "See What Changed: git diff"
         - "Ignore, Remove And Move Files"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS131
           repository: "https://github.com/astrona-io/ATS131"
@@ -88,7 +88,7 @@ spec:
         - "Read The Log"
         - "Name A Commit"
         - "Find Who Changed A Line"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS132
           repository: "https://github.com/astrona-io/ATS132"
@@ -103,7 +103,7 @@ spec:
         - "Restore Files And Amend A Commit"
         - "Revert Or Reset A Commit"
         - "Recover Lost Commits With The Reflog"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS133
           repository: "https://github.com/astrona-io/ATS133"
@@ -119,7 +119,7 @@ spec:
         - "Merge Branches"
         - "Resolve Merge Conflicts"
         - "Stash Work And Tag Releases"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS134
           repository: "https://github.com/astrona-io/ATS134"
@@ -134,7 +134,7 @@ spec:
         - "Connect To A Remote"
         - "Fetch, Pull And Push"
         - "Feature Branches And Pull Requests"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS135
           repository: "https://github.com/astrona-io/ATS135"
